@@ -1,15 +1,3 @@
-:root {
-  /* Solarized-inspired warm academic light palette */
-  --bg: #fdf6e3;
-  --surface: #f7efda;
-  --text: #073642;
-  --muted: #586e75;
-  --accent: #1d5d8c;
-  --accent-hover: #b54524;
-  --border: #e4dac1;
-  --underline: rgba(29, 93, 140, 0.35);
-}
-
 *,
 *::before,
 *::after {
@@ -17,146 +5,114 @@
 }
 
 html {
-  font-size: 18px;
+  font-size: 16px;
   -webkit-text-size-adjust: 100%;
-  background-color: var(--bg);
+  background-color: #ffffff;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: var(--bg);
-  color: var(--text);
-  font-family: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  font-optical-sizing: auto;
+  background-color: #ffffff;
+  color: #111111;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
 }
 
 .container {
-  max-width: 680px;
+  max-width: 700px;
   margin: 0 auto;
-  padding: 5.5rem 1.75rem 5rem;
+  padding: 4rem 1.5rem 4rem;
 }
 
 a {
-  color: var(--accent);
+  color: #111111;
   text-decoration: underline;
-  text-decoration-color: var(--underline);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-  transition: color 0.16s ease, text-decoration-color 0.16s ease;
+  text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--accent-hover);
-  text-decoration-color: var(--accent-hover);
+  color: #555555;
 }
 
 .site-header {
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 h1 {
-  margin: 0 0 0.65rem;
-  font-size: 2.35rem;
-  font-weight: 500;
+  margin: 0 0 0.6rem;
+  font-size: 1.9rem;
+  font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.15;
-  color: var(--text);
+  line-height: 1.2;
 }
 
 .links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.55rem;
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.76rem;
-  letter-spacing: 0.02em;
-}
-
-.links a {
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  padding-bottom: 1px;
-}
-
-.links a:hover {
-  border-bottom-color: var(--accent-hover);
+  gap: 0.5rem;
+  font-size: 0.95rem;
 }
 
 .links .sep {
-  color: var(--muted);
-  opacity: 0.65;
+  color: #777777;
 }
 
 section {
-  padding: 2.25rem 0;
+  padding: 1.75rem 0;
 }
 
 h2 {
-  margin: 0 0 1.4rem;
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.72rem;
-  font-weight: 500;
+  margin: 0 0 1.25rem;
+  font-size: 0.82rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--muted);
+  letter-spacing: 0.06em;
+  color: #555555;
 }
 
 .entry {
-  padding: 0.85rem 0;
-  border-bottom: 1px dashed var(--border);
+  margin-bottom: 1.1rem;
 }
 
-.entry:first-of-type {
-  padding-top: 0;
-}
-
-.entry:last-of-type {
-  border-bottom: none;
+.entry:last-child {
+  margin-bottom: 0;
 }
 
 .entry-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 1.25rem;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
 h3 {
   margin: 0;
-  font-size: 1.16rem;
+  font-size: 1.02rem;
   font-weight: 500;
   line-height: 1.4;
 }
 
 .meta {
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.74rem;
-  font-variant-numeric: tabular-nums;
-  color: var(--muted);
+  font-size: 0.88rem;
+  color: #555555;
   white-space: nowrap;
-  flex-shrink: 0;
 }
 
-@media (max-width: 620px) {
-  html {
-    font-size: 16.5px;
-  }
-
+@media (max-width: 600px) {
   .container {
-    padding: 3.25rem 1.25rem 3.5rem;
+    padding: 2.5rem 1.15rem 3rem;
   }
 
   h1 {
-    font-size: 1.95rem;
+    font-size: 1.65rem;
   }
 
   .entry-head {
     flex-direction: column;
-    gap: 0.25rem;
+    gap: 0.15rem;
   }
 }
