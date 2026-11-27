@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qasim Nadeem — Computer Science | Princeton &amp; CMU-Q</title>
+  <meta name="description" content="Qasim Nadeem — Computer Scientist and Applied AI/ML Engineer. M.S. in Computer Science from Princeton University (2019), B.S. from Carnegie Mellon University in Qatar (2017). Former Applied AI/ML SWE at Meta and Netflix.">
+  <link rel="canonical" href="https://nadeem-qasim.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Qasim Nadeem">
+  <meta property="og:description" content="Computer Scientist and Applied AI/ML Engineer. Princeton University (M.S. CS), Carnegie Mellon University in Qatar (B.S. CS), previously at Meta and Netflix.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nadeem-qasim.github.io/">
+
+  <!-- Structured Data (Person Entity Disambiguation) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Qasim Nadeem",
+    "url": "https://nadeem-qasim.github.io/",
+    "email": "mailto:qnadeem@alumni.princeton.edu",
+    "jobTitle": "Computer Scientist & Applied AI/ML Engineer",
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Princeton University",
+        "sameAs": "https://www.princeton.edu/"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Carnegie Mellon University in Qatar",
+        "sameAs": "https://www.qatar.cmu.edu/"
+      }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/qasim-nadeem-/",
+      "https://github.com/nadeem-qasim"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="site-header">
+      <h1>Qasim Nadeem</h1>
+      <p class="bio">
+        Computer scientist and Applied AI/ML engineer. I hold an M.S. in Computer Science from
+        <strong>Princeton University</strong> (2019) and a B.S. in Computer Science from
+        <strong>Carnegie Mellon University in Qatar</strong> (2017). Previously, I worked as an
+        Applied AI/ML Software Engineer at <strong>Meta</strong> (2019&ndash;2025) and
+        <strong>Netflix</strong> (2025&ndash;2026).
+      </p>
+      <nav class="links" aria-label="Profile links">
+        <a href="mailto:qnadeem@alumni.princeton.edu">Email</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="https://github.com/nadeem-qasim" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="https://www.linkedin.com/in/qasim-nadeem-/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section id="research">
+      <h2>Research Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Reliability of LLM Activation Explanations</h3>
+          <span class="meta">Independent Research &middot; 2026</span>
+        </div>
+        <p>
+          Designed experiments to test whether activation explanations of large language models can be made more
+          reliable using reconstruction score changes from deletions. Evaluations on Qwen 7B and 27B on Re-DocRED
+          found that although true claims dropped the score more on average, the gap was concentrated locally in the
+          final explanation sentence, making it a poor discriminator.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Hierarchical Discrete Representations</h3>
+          <span class="meta">Meta (FAIR) &middot; 2021&ndash;2022</span>
+        </div>
+        <p class="advisor">Advisor: I. Zeki Yalniz, Facebook AI Research</p>
+        <ul>
+          <li>Proposed, advocated to fund, and led a study on representing image and text embeddings for generalization to new items in large-scale recommenders such as DLRM (Naumov et al., 2019).</li>
+          <li>Proposed encoding content embeddings as quantized buckets across multiple granularities to bypass manual labeling and slow taxonomy growth; evaluated 40+ configurations (RVQ via FAISS, LSH, K-Means, code-depth, embedding-table and hash-bucket sizes) on 500M items both intrinsically and in downstream recommenders.</li>
+          <li>Coarse-to-fine RVQ prefixes (+0.4% relative AUC in click prediction) outperformed any single prefix, raw embeddings (&lt;0.01%), and alternative encodings (LSH second at 0.24%).</li>
+          <li>Adopted internally across 5+ models and 3+ surfaces for item/user embeddings and similarity retrieval; closely related constructions were later published by Google (Rajput et al., 2023; Singh et al., 2024) and Spotify (Penha et al., 2025).</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Multimodal Learning and Human Feedback</h3>
+          <span class="meta">Meta &middot; 2019&ndash;2023</span>
+        </div>
+        <p>
+          Developed a multimodal, multi-level classification model (ResNet + BERT) predicting Facebook Product
+          Taxonomy categories under long-tail imbalance across 500M items and 800+ classes for Marketplace search,
+          safety, and ranking. Led data quality, scale, and distribution improvements via expert seeds, weak
+          supervision with human-in-the-loop, and active learning—accounting for over 70% of model improvements
+          across four years.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Semantic Segmentation Survey</h3>
+          <span class="meta">Princeton University &middot; 2018</span>
+        </div>
+        <p class="advisor">Advisor: Olga Russakovsky</p>
+        <p>
+          Authored a literature survey with over 40 references analyzing architectural tradeoffs and identifying
+          directions in synthetic data and video inference. Presented at the Princeton University Research Symposium;
+          cited by Kanagavelu et al. (2023) and Yi (2020).
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Automata State Complexity</h3>
+          <span class="meta">Carnegie Mellon University in Qatar &middot; 2015&ndash;2016</span>
+        </div>
+        <p class="advisor">Advisor: Christos Kapoutsis</p>
+        <p>
+          Investigated tighter state complexity bounds for two-way finite automata on restricted subproblems
+          (18-unit independent study).
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Graceful Tree Conjecture</h3>
+          <span class="meta">Carnegie Mellon University in Qatar &middot; Summer 2015</span>
+        </div>
+        <p class="advisor">Advisor: Niraj Khare</p>
+        <p>
+          Explored the graceful tree conjecture via its bijection with parking functions; awarded a summer research
+          grant and presented at the Carnegie Mellon University Research Symposium.
+        </p>
+      </article>
+    </section>
+
+    <section id="industry">
+      <h2>Industry Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Applied AI/ML Software Engineer, Netflix</h3>
+          <span class="meta">2025&ndash;2026</span>
+        </div>
+        <p>
+          Diagnosed mismatches between training and observed distributions, built monitors for concept and feature
+          drift, and improved 99th-percentile serving latency by 3&ndash;10&times; for Netflix's first ads ranking model.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Applied AI/ML Software Engineer, Meta</h3>
+          <span class="meta">2019&ndash;2025</span>
+        </div>
+        <ul>
+          <li>Led 10+ launches driving a 1% top-line engagement increase on Facebook Marketplace (roughly one-third of a 15-person team's metric impact) and launched signals across 10+ recommender models in 5+ partner teams.</li>
+          <li>Launched specialized embedding retrieval for Marketplace shipping (+0.8% transactions) and built a long-term conversion (pComment, pFollow) model with delayed-feedback labeling.</li>
+          <li>Diagnosed why a push-notification ML system failed to transfer offline gains online for months, tracing it to retrieval scarcity and unblocking launches.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Research Scientist, Avey</h3>
+          <span class="meta">Spring 2017</span>
+        </div>
+        <p>
+          Applied weak supervision (Ratner et al., 2017) to improve recall of medical-diagnosis agents on
+          proprietary datasets.
+        </p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="compact-list">
+        <li>
+          <span class="item-main"><strong>Princeton University</strong> &mdash; M.S. in Computer Science (GPA: 3.90)</span>
+          <span class="meta">2019</span>
+        </li>
+        <li>
+          <span class="item-main"><strong>Carnegie Mellon University in Qatar</strong> &mdash; B.S. in Computer Science (GPA: 3.91)</span>
+          <span class="meta">2017</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul class="compact-list">
+        <li>
+          <span class="item-main"><strong>Princeton University</strong> &mdash; Teaching Assistant, Algorithms &amp; Data Structures (4 semesters)</span>
+          <span class="meta">2017&ndash;2019</span>
+        </li>
+        <li>
+          <span class="item-main"><strong>Carnegie Mellon University in Qatar</strong> &mdash; Teaching Assistant, Math, CS Theory &amp; Writing (6 semesters)</span>
+          <span class="meta">2013&ndash;2016</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Talks &amp; Awards</h2>
+      <ul class="compact-list">
+        <li>
+          <span class="item-main">Meta Lunch and Learn Series</span>
+          <span class="meta">2023</span>
+        </li>
+        <li>
+          <span class="item-main">Princeton University Research Symposium</span>
+          <span class="meta">2018</span>
+        </li>
+        <li>
+          <span class="item-main">Carnegie Mellon Campus Scholar</span>
+          <span class="meta">2017</span>
+        </li>
+        <li>
+          <span class="item-main">Carnegie Mellon University Research Symposium</span>
+          <span class="meta">2015</span>
+        </li>
+        <li>
+          <span class="item-main">Top 20, International Math Olympiad Pakistan Training Camp</span>
+          <span class="meta">2011</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>Qasim Nadeem &middot; <a href="mailto:qnadeem@alumni.princeton.edu">qnadeem@alumni.princeton.edu</a></p>
+    </footer>
+  </main>
+</body>
+</html>
