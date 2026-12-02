@@ -86,7 +86,6 @@ h2 {
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-  flex-wrap: wrap;
 }
 
 h3 {
@@ -100,6 +99,7 @@ h3 {
   font-size: 0.88rem;
   color: #555555;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 @media (max-width: 600px) {
