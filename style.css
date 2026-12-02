@@ -15,7 +15,8 @@ body {
   min-height: 100vh;
   background-color: #ffffff;
   color: #111111;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Jost", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.05rem;
   line-height: 1.65;
 }
 
@@ -28,24 +29,27 @@ body {
 a {
   color: #111111;
   text-decoration: underline;
+  text-decoration-color: #c7c7c7;
+  text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
 a:hover {
-  color: #555555;
+  text-decoration-color: #111111;
 }
 
 .site-header {
   padding-bottom: 1.5rem;
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e8e6e6;
 }
 
 h1 {
   margin: 0 0 0.6rem;
-  font-size: 1.9rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
+  font-family: "Forum", Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
 }
 
 .links {
@@ -57,7 +61,11 @@ h1 {
 }
 
 .links .sep {
-  color: #777777;
+  color: #999997;
+}
+
+.links .email {
+  color: #414141;
 }
 
 section {
@@ -66,26 +74,20 @@ section {
 
 h2 {
   margin: 0 0 1.25rem;
-  font-size: 0.82rem;
-  font-weight: 600;
+  font-family: "Forum", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #555555;
+  letter-spacing: 0.12em;
+  color: #414141;
 }
 
 .entry {
-  margin-bottom: 1.1rem;
+  margin-bottom: 1.4rem;
 }
 
 .entry:last-child {
   margin-bottom: 0;
-}
-
-.entry-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
 }
 
 h3 {
@@ -96,10 +98,9 @@ h3 {
 }
 
 .meta {
-  font-size: 0.88rem;
-  color: #555555;
-  white-space: nowrap;
-  flex-shrink: 0;
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  color: #6b6b69;
 }
 
 @media (max-width: 600px) {
@@ -108,11 +109,14 @@ h3 {
   }
 
   h1 {
-    font-size: 1.65rem;
+    font-size: 2rem;
   }
 
-  .entry-head {
-    flex-direction: column;
-    gap: 0.15rem;
+  .links .sep-email {
+    display: none;
+  }
+
+  .links .email {
+    flex-basis: 100%;
   }
 }
