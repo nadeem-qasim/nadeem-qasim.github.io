@@ -23,7 +23,10 @@ body {
 .container {
   max-width: 700px;
   margin: 0 auto;
-  padding: 4rem 1.5rem 4rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 4rem 1.5rem 2.5rem;
 }
 
 a {
@@ -44,27 +47,29 @@ a:hover {
 }
 
 h1 {
-  margin: 0 0 0.6rem;
+  margin: 0;
   font-size: 2.2rem;
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.15;
 }
 
+.site-footer {
+  margin-top: auto;
+  padding-top: 2rem;
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   font-size: 0.95rem;
 }
 
 .links .sep {
   color: #999997;
-}
-
-.links .email {
-  color: #414141;
 }
 
 section {
@@ -94,18 +99,10 @@ h3 {
 
 @media (max-width: 600px) {
   .container {
-    padding: 2.5rem 1.15rem 3rem;
+    padding: 2.5rem 1.15rem 2rem;
   }
 
   h1 {
     font-size: 2rem;
-  }
-
-  .links .sep-email {
-    display: none;
-  }
-
-  .links .email {
-    flex-basis: 100%;
   }
 }
